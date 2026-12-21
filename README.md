@@ -4,6 +4,12 @@ Firmware for a small autonomous rover. The rover moves on a grid, finds obstacle
 
 Final-year project, made in a team of two with **Idir Bouindour**. Written in **C**.
 
+## 🎥 Video
+
+[![Project presentation video](https://img.youtube.com/vi/UHLZPz7deHc/hqdefault.jpg)](https://youtu.be/UHLZPz7deHc)
+
+[Watch the project presentation on YouTube](https://youtu.be/UHLZPz7deHc)
+
 The rover has two boards:
 
 | Folder | Board | Job | Tools |
