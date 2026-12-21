@@ -2,7 +2,7 @@
 
 Firmware for a small autonomous rover. The rover moves on a grid, finds obstacles with ultrasonic sensors, builds a simple map and sends its position to a ground station with **MAVLink**.
 
-Final-year project. Written in **C** with **STM32CubeIDE**, the **STM32 HAL** and **FreeRTOS**.
+Final-year project, made in a team of two with **Idir Bouindour**. Written in **C** with **STM32CubeIDE**, the **STM32 HAL** and **FreeRTOS**.
 
 ## Hardware
 
