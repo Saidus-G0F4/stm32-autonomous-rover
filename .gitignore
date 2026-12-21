@@ -2,5 +2,9 @@ Debug/
 Release/
 *.launch
 .settings/
-Drivers/
-Middlewares/
+stm32-firmware/Drivers/
+stm32-firmware/Middlewares/
+esp32-bridge/build/
+esp32-bridge/sdkconfig
+esp32-bridge/sdkconfig.old
+esp32-bridge/main/wifi_secrets.h
